@@ -1,0 +1,9 @@
+langchain
+chromadb
+sentence-transformers
+requests
+beautifulsoup4
+pyttsx3
+SpeechRecognition
+pyaudio
+ollama
